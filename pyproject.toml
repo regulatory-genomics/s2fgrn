@@ -1,0 +1,72 @@
+[project]
+name = "s2fgrn"
+version = "0.1.0"
+description = "Sequence-to-function gene-regulatory network construction tools"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "numpy>=2.0",
+    "polars>=1.41.2",
+    "torch>=2.4",
+    "einops>=0.8",
+    "pooch>=1.8",
+    "tqdm>=4.66",
+    "regbench @ git+https://github.com/Bocheng-Li/regbench.git",
+    "regbench-data @ git+https://github.com/Bocheng-Li/regbench_data.git",
+    "snapatac2",
+    "rustworkx>=0.15",
+    "anndata>=0.10",
+    "pybigwig>=0.3.22",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+]
+
+[project.optional-dependencies]
+# Sequence model, fine-tuning and attribution.
+model = [
+    "torch>=2.4",
+    "einops>=0.8",
+    "pooch>=1.8",
+    "tqdm>=4.66",
+    "regbench @ git+https://github.com/Bocheng-Li/regbench.git",
+    "regbench-data @ git+https://github.com/Bocheng-Li/regbench_data.git",
+]
+# SnapATAC2 PWM binding, ATAC gene activity and BigWig preparation.
+snap = [
+    "snapatac2",
+    "rustworkx>=0.15",
+    "anndata>=0.10",
+    "pybigwig>=0.3.22",
+    "scipy>=1.13",
+]
+# RNA matrix input and SVG/PDF plotting.
+analysis = [
+    "anndata>=0.10",
+    "matplotlib>=3.9",
+    "scipy>=1.13",
+]
+dev = [
+    "pytest>=8",
+]
+all = [
+    "torch>=2.4",
+    "einops>=0.8",
+    "pooch>=1.8",
+    "tqdm>=4.66",
+    "regbench @ git+https://github.com/Bocheng-Li/regbench.git",
+    "regbench-data @ git+https://github.com/Bocheng-Li/regbench_data.git",
+    "snapatac2",
+    "rustworkx>=0.15",
+    "anndata>=0.10",
+    "pybigwig>=0.3.22",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+]
+
+[project.scripts]
+s2fgrn-build-grn = "s2fgrn.grn.build:main"
+s2fgrn-predict-tf-binding = "s2fgrn.tl.snapatac_binding:main"
+
+[build-system]
+requires = ["uv_build>=0.11.8,<0.12.0"]
+build-backend = "uv_build"
