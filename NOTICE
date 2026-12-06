@@ -1,0 +1,30 @@
+AlphaGenome is provided under and subject to the AlphaGenome Terms of Use found at https://deepmind.google.com/science/alphagenome/model-terms
+
+AlphaGemini model provenance
+---------------------------
+AlphaGemini was trained by distilling AlphaGenome. The distilled AlphaGemini
+model parameters are Model Parameter Derivatives under the AlphaGenome Model
+Parameters Terms of Use; they are not the original AlphaGenome model parameters.
+
+A copy of the supplied terms, last modified December 10, 2025, is included in
+LICENSE-AlphaGenome.txt. The repository and source distribution also include the
+original PDF at licenses/AlphaGenome-Model-Terms-of-Use.pdf.
+Use and redistribution of the distilled model parameters and their derivatives
+remain subject to those terms, including the restrictions on commercial use
+and use on behalf of commercial organizations.
+
+Predictions and Output Derivatives are subject to the AlphaGenome Output Terms
+of Use found at https://deepmind.google.com/science/alphagenome/output-terms.
+
+s2fgrn source-code licenses
+--------------------------
+Original s2fgrn source code and documentation:
+Copyright (c) 2026 Bocheng Li
+Licensed under the MIT License in LICENSE, except where another license is
+identified. The MIT License does not apply to the model parameters, derivatives,
+or outputs described above.
+
+Third-party source code in src/s2fgrn/model/alphagemini_128.py:
+Copyright 2023 Calico LLC
+Licensed under the Apache License, Version 2.0. The original notice is retained
+in the file; the complete license is included in licenses/Apache-2.0.txt.

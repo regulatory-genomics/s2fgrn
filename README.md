@@ -7,6 +7,47 @@ activity-informed personalized PageRank.
 
 For a complete runnable walkthrough, see [TUTORIAL.md](TUTORIAL.md).
 
+## License
+
+Original s2fgrn source code and documentation are licensed under the
+[MIT License](LICENSE), Copyright (c) 2026 Bocheng Li, except where another
+license is identified. Third-party code retains its existing copyright and
+license notices. In particular,
+[`alphagemini_128.py`](src/s2fgrn/model/alphagemini_128.py) retains its Calico LLC
+copyright notice and [Apache License 2.0](licenses/Apache-2.0.txt).
+
+The MIT License does not apply to AlphaGemini's distilled model parameters,
+their derivatives, or model outputs; these remain subject to the AlphaGenome
+terms described below. See [NOTICE](NOTICE) for model provenance and source-code
+license notices.
+
+### AlphaGemini model terms
+
+AlphaGemini was trained by distilling AlphaGenome. Its distilled model parameters
+are **Model Parameter Derivatives** under the **AlphaGenome Model Parameters
+Terms of Use** and remain subject to those terms, including their restrictions
+on commercial use and use on behalf of commercial organizations. Non-commercial
+use must also meet the eligibility requirements and all other conditions in the
+terms.
+
+The supplied terms (last modified December 10, 2025) are included as
+[plain text](LICENSE-AlphaGenome.txt) and as the
+[original PDF](licenses/AlphaGenome-Model-Terms-of-Use.pdf). See also the
+[required notice and model provenance](NOTICE) and the
+[official model terms](https://deepmind.google.com/science/alphagenome/model-terms).
+
+Predictions generated using AlphaGemini and their Output Derivatives are also
+subject to the
+[AlphaGenome Output Terms of Use](https://deepmind.google.com/science/alphagenome/output-terms).
+When distributing model parameters or derivatives, include the applicable terms,
+the required notice, and prominent notices of modifications as required by the
+terms. Published or distributed outputs must carry the required output-terms
+notice and identify modifications.
+
+These model-use terms do not replace existing source-code license notices,
+including the Apache License 2.0 notice in
+[`alphagemini_128.py`](src/s2fgrn/model/alphagemini_128.py).
+
 ## Build a filtered GRN
 
 The recommended closed-control workflow applies filters in this order:

@@ -3,6 +3,14 @@ name = "s2fgrn"
 version = "0.1.0"
 description = "Sequence-to-function gene-regulatory network construction tools"
 readme = "README.md"
+# Original code is MIT; bundled third-party source retains Apache-2.0.
+license = "MIT AND Apache-2.0"
+license-files = [
+    "LICENSE",
+    "licenses/Apache-2.0.txt",
+    "LICENSE-AlphaGenome.txt",
+    "NOTICE",
+]
 requires-python = ">=3.10,<3.13"
 dependencies = [
     "numpy>=2.0",
@@ -70,3 +78,6 @@ s2fgrn-predict-tf-binding = "s2fgrn.tl.snapatac_binding:main"
 [build-system]
 requires = ["uv_build>=0.11.8,<0.12.0"]
 build-backend = "uv_build"
+
+[tool.uv.build-backend]
+source-include = ["licenses/AlphaGenome-Model-Terms-of-Use.pdf"]
